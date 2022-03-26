@@ -19,11 +19,3 @@ wsl --install
 sudo apt-get update
 sudo apt-get install build-essential gdb
 ```
-
-5. It is recommended to store your project files under the WSL file system (not on your Windows file system). You can use the Windows file explorer to navigate there.
-
-```
-\\wsl$\Ubuntu\home\<username>
-```
-
-6. When collaborating, one member of the pair should now create a new folder there, for example `matam-hw1`. Later (explained in [TO-ADD]), that person will create a GitHub repository, and other collaborators would clone it.
