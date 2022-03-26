@@ -20,9 +20,9 @@ sudo apt-get update
 sudo apt-get install build-essential gdb
 ```
 
-5. It is recommended to store your project files under the WSL file system (not on your Windows file system). You can use the Windows file explorer to navigate there: 
+5. It is recommended to store your project files under the WSL file system (not on your Windows file system). You can use the Windows file explorer to navigate there, then create a new folder, for example `matam-hw1`, under:
 
 ```
-\\wsl$\Ubuntu\home
+\\wsl$\Ubuntu\home\<username>
 ```
 
